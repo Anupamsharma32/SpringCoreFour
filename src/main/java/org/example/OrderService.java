@@ -10,6 +10,14 @@ public class OrderService {
     public OrderService(NotificationService notificationService){
         this.notificationService=notificationService;
     }
+
+    public void setNotificationService(NotificationService notificationService) {
+        this.notificationService = notificationService;
+    }
+
+    public OrderService(){
+
+    }
     public void placeOrder(){
         System.out.println("order placed");
         notificationService.sendNotification();
