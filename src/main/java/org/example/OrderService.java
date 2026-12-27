@@ -6,7 +6,10 @@ import org.example.Notificaton.SmsService;
 
 public class OrderService {
 //    EmailService emailService=new EmailService();
-    NotificationService notificationService=new SmsService();
+    NotificationService notificationService;
+    public OrderService(NotificationService notificationService){
+        this.notificationService=notificationService;
+    }
     public void placeOrder(){
         System.out.println("order placed");
         notificationService.sendNotification();
